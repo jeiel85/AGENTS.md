@@ -1,4 +1,6 @@
-# AGENTS.md
+# AGENTS.md — AI 코딩 에이전트 작업 규칙 템플릿
+
+**[소개 페이지](https://jeiel85.github.io/AGENTS.md/)**
 
 AI 코딩 에이전트를 위한 범용 작업 규칙 및 프로젝트 관리 템플릿입니다.
 
